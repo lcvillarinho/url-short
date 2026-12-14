@@ -69,3 +69,28 @@ make cover  # relatório de cobertura
 - `internal/repository` — interface + implementação SQLite
 - `internal/code` — geração de códigos base62
 - `internal/validate` — validação de URL e alias
+
+## PoC — Identificação do modelo
+
+Este projeto foi montado como uma PoC para testar o modelo **Inkling-2-Mini**,
+rodando localmente via [Splash](https://github.com/incoai/splash).
+
+### Detalhes do modelo e stack
+- **Modelo:** `unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M` (GGUF, ~Q4_K_M)
+- **Engine/runtime:** [Splash](https://github.com/incoai/splash) (incoai) —
+  inferência local em Apple silicon, via provider `splash`
+- **Pi (harness):** provider `splash`, `PI_REASONING_LEVEL=low`
+- **Stack do app:** Go 1.25, Echo v4, SQLite (modernc.org/sqlite, sem CGO), testify
+
+### Medindo o uso desta sessão
+- **Duração:** ~13 min (13:11 → 13:24, horário UTC da sessão)
+- **Turns do modelo:** 66
+- **Tokens por tipo (soma dos 66 turns):**
+  - input: ~24,3 mil
+  - output: ~39,1 mil
+  - reasoning: ~3,7 mil
+  - cacheRead: ~2,43 milhões (prefixes cacheados, em grande parte)
+  - totalTokens reportado: ~2,49 milhões
+- **Custo:** $0 (inferência local)
+
+Cobertura: 87,2% em `internal/` (84 testes, `go test -race`).
