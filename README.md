@@ -7,6 +7,8 @@ Uma mini-API de encurtador de URL em Go, com Echo + SQLite (sem CGO) — constru
 Este projeto foi montado como uma PoC para testar o modelo **Inkling-2-Mini**,
 rodando localmente via [Splash](https://github.com/incoai/splash).
 
+A ideia da PoC era gerar o projeto inteiro num prompt só e observar como o modelo se comporta — se ele consegue arquitetar, testar e documentar de ponta a ponta, ou se trava em detalhes simples.
+
 ### Detalhes do modelo e stack
 - **Modelo:** `unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M` (GGUF, ~Q4_K_M)
 - **Engine/runtime:** [Splash](https://github.com/incoai/splash) (incoai) —
