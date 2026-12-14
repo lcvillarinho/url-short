@@ -1,3 +1,36 @@
-urlshort.db
-*.db
+# Build artifacts
+/url-short
+/url-short.exe
+/bin/
+/dist/
+/out/
+
+# Binaries
+*.exe
+*.out
+
+# Coverage / test artifacts
 coverage.out
+*.coverprofile
+
+# Local databases & runtime leftovers
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Env / credentials
+.env
+.env.local
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
