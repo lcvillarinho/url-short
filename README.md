@@ -94,3 +94,7 @@ rodando localmente via [Splash](https://github.com/incoai/splash).
 - **Custo:** $0 (inferência local)
 
 Cobertura: 87,2% em `internal/` (84 testes, `go test -race`).
+
+### Prompt original
+
+O prompt completo usado para montar a PoC está em [docs/PROMPT.md](docs/PROMPT.md).
