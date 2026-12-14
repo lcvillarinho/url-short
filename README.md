@@ -1,8 +1,8 @@
 # URL Shortener
 
-Um encurtador de URL simples em Go (Echo v4 + SQLite via modernc.org/sqlite, sem CGO).
+Uma mini-API de encurtador de URL em Go, com Echo + SQLite (sem CGO) — construída como PoC para testar um modelo local.
 
-## PoC — Identificação do modelo
+## Sobre esta PoC
 
 Este projeto foi montado como uma PoC para testar o modelo **Inkling-2-Mini**,
 rodando localmente via [Splash](https://github.com/incoai/splash).
