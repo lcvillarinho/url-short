@@ -14,6 +14,13 @@ rodando localmente via [Splash](https://github.com/incoai/splash).
 - **Pi (harness):** provider `splash`, `PI_REASONING_LEVEL=low`
 - **Stack do app:** Go 1.25, Echo v4, SQLite (modernc.org/sqlite, sem CGO), testify
 
+### Ambiente local
+
+- **Plataforma:** macOS 26.6.2 (arm64)
+- **CPU:** Apple M4 Pro (14 cores)
+- **Memória:** 48 GB
+- **Engine:** Splash — recomendado em Apple silicon, M3 ou superior
+
 ### Medindo o uso desta sessão
 - **Duração:** ~13 min (13:11 → 13:24, horário UTC da sessão)
 - **Turns do modelo:** 66
