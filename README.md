@@ -19,7 +19,7 @@ rodando localmente via [Splash](https://github.com/incoai/splash).
 - **Plataforma:** macOS 26.6.2 (arm64)
 - **CPU:** Apple M4 Pro (14 cores)
 - **Memória:** 48 GB
-- **Engine:** Splash — recomendado em Apple silicon, M3 ou superior
+- **Engine:** Splash (incoai)
 
 ### Medindo o uso desta sessão
 - **Duração:** ~13 min (13:11 → 13:24, horário UTC da sessão)
